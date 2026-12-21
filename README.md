@@ -1,4 +1,5 @@
 # ASCII Video
+![demo](demo.gif)
 ## Code
 ```python
 import cv2, sys, time, numpy as np
